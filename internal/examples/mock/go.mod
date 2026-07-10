@@ -1,6 +1,6 @@
 module cloud.google.com/go/internal/examples/mock
 
-go 1.24.0
+go 1.25.0
 
 require (
 	cloud.google.com/go/translate v1.12.7
@@ -9,9 +9,9 @@ require (
 
 require (
 	cloud.google.com/go/longrunning v0.7.0 // indirect
-	golang.org/x/net v0.43.0 // indirect
-	golang.org/x/sys v0.35.0 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/api v0.247.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20250818200422-3122310a409c // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20250818200422-3122310a409c // indirect
